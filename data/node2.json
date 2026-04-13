@@ -1,0 +1,18 @@
+{
+  "difficulty": 3,
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": 1775923913.3222005,
+      "transactions": [],
+      "previous_hash": "0",
+      "nonce": 0,
+      "hash": "dd6969236160b140670f9fe49dbfb3ffbf77c126dcc86963746022eba8dc848f"
+    }
+  ],
+  "pending_transactions": [],
+  "nodes": [
+    "http://node1:8001",
+    "http://node3:8003"
+  ]
+}
